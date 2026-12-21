@@ -3,8 +3,9 @@
 // Do NOT hardcode any admin checks in the frontend. Always read `role` from DB.
 
 (function () {
-  const SUPABASE_URL = 'https://lwrhnnfcmqvdodlsmwif.supabase.co';
-  const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imx3cmhubmZjbXF2ZG9kbHNtd2lmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzIyMzk1MjIsImV4cCI6MjA4NzgxNTUyMn0.Xq8cxoytVBVzYz7WqQnrs6r2kkUOq8k804lK7UMFL1o';
+    const SUPABASE_URL = 'https://uuvyuhndoujdsbqcjmyi.supabase.co';
+  const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InV1dnl1aG5kb3VqZHNicWNqbXlpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc4NTU4MzgsImV4cCI6MjExMzQzMTgzOH0.MSY1QjTJxNNJaaiey8e2iBs3KQcZIbEDgGPZFJribV4';
+
 
   if (!window.supabase) {
     console.error('[Supabase] CDN not loaded. Ensure @supabase/supabase-js is included before supabase.js');
